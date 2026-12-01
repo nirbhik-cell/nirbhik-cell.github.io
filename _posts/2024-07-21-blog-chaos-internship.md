@@ -1,5 +1,5 @@
 ---
-title: "Chaos from First Principles: My First Summer of Research"
+title: "Chaos: My First Summer of Research"
 date: 2026-12-01
 tags: [physics, chaos theory, nonlinear dynamics, research, python]
 summary: "A summer of chaos theory with Dr. Sudeshna Sinha at IISER Mohali: a chaotic map that dies on a computer after 53 steps, the road from the logistic map to the Lorenz attractor, and the open repository that grew out of it."
