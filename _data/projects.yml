@@ -1,7 +1,12 @@
 # Projects (software, repos, tools), shown on /projects/. Newest year first is applied automatically.
 # Only `year` and `title` are required. Copy templates/project.yml for the full shape.
 # Entries marked `sample: true` show a "Sample entry" note: edit the entry and delete that line, or delete the block.
-
+- year: 2026
+  title: "Fiber-laser experiment and four-wave mixing simulations"
+  summary: "Contributed to an ongoing fiber-laser experiment in a nonlinear photonics lab. Simulated parametric four-wave mixing pairs, running the simulations on the Rudra supercomputer."
+  link:
+    - { label: GitHub, url: "" }
+    - { label: Blog, url: "https://nirbhik-cell.github.io/blog/" }
 - year: 2024
   title: Maps, flows and chaos
   summary: "Numerical study of chaos in deterministic systems: maps (logistic, tent, Hénon, cat map) and flows (Lorenz, Rössler), with Lyapunov exponents, bifurcations, Feigenbaum constants, synchronisation and chaos control."
