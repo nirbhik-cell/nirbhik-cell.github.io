@@ -42,6 +42,7 @@ education:
 
 experience:
   - start: 2026-12
+    end: present
     role: Lab Member
     lab: Ultra Low Temperature Lab
     institution: IISER Mohali
