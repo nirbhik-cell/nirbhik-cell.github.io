@@ -6,7 +6,7 @@
   summary: "Contributed to an ongoing fiber-laser experiment in a nonlinear photonics lab. Simulated parametric four-wave mixing pairs, running the simulations on the Rudra supercomputer."
   links:
     - { label: Blog, url: "https://nirbhik-cell.github.io/blog/2026/12/01/blog-IITB-internship/" }
-- year: 2024
+- year: 2025
   title: Maps, flows and chaos
   summary: "Numerical study of chaos in deterministic systems: maps (logistic, tent, Hénon, cat map) and flows (Lorenz, Rössler), with Lyapunov exponents, bifurcations, Feigenbaum constants, synchronisation and chaos control."
   link: https://github.com/nirbhik-cell/Chaos
