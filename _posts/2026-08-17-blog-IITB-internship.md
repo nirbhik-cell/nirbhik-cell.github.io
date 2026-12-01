@@ -1,6 +1,6 @@
 ---
 title: "A Fibre Fuse, Five Gutter Balls, and a Question I Can't Answer Yet"
-date: 2026-12-01
+date: 2026-08-17
 author: Nirbhik Gupta
 tags: [internship, IIT Bombay, fibre optics, four-wave mixing, supercontinuum, research diary]
 ---

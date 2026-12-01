@@ -5,7 +5,14 @@
   title: "Fiber-laser experiment and four-wave mixing simulations"
   summary: "Contributed to an ongoing fiber-laser experiment in a nonlinear photonics lab. Simulated parametric four-wave mixing pairs, running the simulations on the Rudra supercomputer."
   links:
-    - { label: Blog, url: "https://nirbhik-cell.github.io/blog/2026/12/01/blog-IITB-internship/" }
+    - { label: Blog, url: "https://nirbhik-cell.github.io/blog/2026/08/17/blog-IITB-internship/" }
+- year: 2026
+  title: TDSE simulator
+  summary: "Time-dependent Schrödinger equation solved on a grid, reproducing tunneling, double-slit interference, quantized levels, coherent states, resonance and revivals, each checked against its analytic solution."
+  link: https://nirbhik-cell.github.io/TDSE-simulator/
+  links:
+    - { label: GitHub, url: https://github.com/nirbhik-cell/TDSE-simulator }
+    - { label: Project page, url: "https://nirbhik-cell.github.io/TDSE-simulator/" }
 - year: 2025
   title: Maps, flows and chaos
   summary: "Numerical study of chaos in deterministic systems: maps (logistic, tent, Hénon, cat map) and flows (Lorenz, Rössler), with Lyapunov exponents, bifurcations, Feigenbaum constants, synchronisation and chaos control."
