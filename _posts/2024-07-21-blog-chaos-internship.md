@@ -157,7 +157,7 @@ The **Rössler** system (\(a=b=0.2\), \(c=5.7\)) gave me a bifurcation diagram o
 
 ## What came after the summer
 
-The internship ended with scripts and handwritten notes. In 2026 I rebuilt it as a repository, and kept going in the same spirit: take an idea, derive it, code it, and compare against a known value. A few highlights:
+The internship ended with scripts and handwritten notes. I rebuilt it as a repository, and kept going in the same spirit: take an idea, derive it, code it, and compare against a known value. A few highlights:
 
 - **Universality.** A completely different map, \(r\sin(\pi x)\), has the same Feigenbaum constants. Different formula, same \(4.669\ldots\) and \(-2.5029\ldots\).
 - **Synchronisation.** Two logistic maps at \(r=4\), coupled with strength \(\epsilon\), lock onto the same chaotic orbit exactly when the transverse Lyapunov exponent \(\ln 2+\ln|1-2\epsilon|\) is negative, which gives \(\tfrac14<\epsilon<\tfrac34\). The simulation agrees: on a grid of 400 values it syncs for \(0.251\le\epsilon\le0.749\).
