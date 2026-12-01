@@ -34,12 +34,7 @@ education:
     degree: Senior Secondary (Class 12)
     institution: Modern Delhi International School, New Delhi
     note: CBSE Board
-  - start: 2020
-    end: 2022
-    degree: Secondary (Class 10)
-    institution: Modern Delhi Public School, New Delhi
-    note: CBSE Board    
-
+    
 experience:
   - start: 2026-12
     end: present
