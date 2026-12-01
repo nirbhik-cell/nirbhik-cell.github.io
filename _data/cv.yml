@@ -34,22 +34,22 @@ education:
 
 experience:
   - start: 2026-05
-    end: present
+    end: 2026-07
     role: Research Intern (hybrid)
     lab: PhInLAB
     institution: IIT Bombay
     advisor: Prof. Arun Surendran
     link: https://sites.google.com/view/phinlab/home
-    lab_description: "Nonlinear photonics and laser systems development: fiber laser sources used in spectroscopy and sensing."   # from the lab's own page
-    bullets:                                                                                                         # DRAFT
+    lab_description: "Nonlinear photonics and laser systems development: fiber laser sources used in spectroscopy and sensing." 
+    bullets:                                                                                                         
       - Contributed to an ongoing fiber-laser experiment in a nonlinear photonics lab.
-      - Simulated cascaded four-wave mixing (FWM) in software, running the simulations on the Rudra supercomputer.
+      - Simulated parametric four-wave mixing pairs, running the simulations on the Rudra supercomputer.
   - start: 2025-05
     end: 2025-07
     role: Research Intern
     institution: IISER Mohali
     advisor: Prof. Sudeshna Sinha
-    bullets:                                                                                                         # DRAFT
+    bullets:                                                                                                         
       - Studied nonlinear dynamics and chaos theory, following Strogatz's Nonlinear Dynamics and Chaos.
 
 skills:
