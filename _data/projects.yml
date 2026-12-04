@@ -7,6 +7,13 @@
   links:
     - { label: Blog, url: "https://nirbhik-cell.github.io/blog/2026/08/17/blog-IITB-internship/" }
 - year: 2026
+  title: PhotonicSim
+  summary: "Python library for free-space linear optics: rays, Gaussian beams, diffraction and polarization. Built over time alongside my PHY 211 and PHY 311 optics labs, with simulations of prism spectroscopy, the Fabry-Perot etalon, Michelson and Mach-Zehnder interferometers and Foucault's speed-of-light experiment."
+  link: https://nirbhik-cell.github.io/PhotonicSim/
+  links:
+    - { label: GitHub, url: https://github.com/nirbhik-cell/PhotonicSim }
+    - { label: Project page, url: "https://nirbhik-cell.github.io/PhotonicSim/" }
+- year: 2026
   title: TDSE simulator
   summary: "Time-dependent Schrödinger equation solved on a grid, reproducing tunneling, double-slit interference, quantized levels, coherent states, resonance and revivals, each checked against its analytic solution."
   link: https://nirbhik-cell.github.io/TDSE-simulator/
