@@ -18,4 +18,16 @@ learning:
   - start: 2026-08
     title: IQM Quantum Summer School 2026
     note: "25 to 27 August. Practical sessions on quantum algorithms and superconducting hardware: built and ran circuits (Bernstein-Vazirani, Grover's search, QAOA) on IQM Resonance, and studied pulse-level control and noise."
-life: []
+life:
+  - start: 2026-02
+    title: "Insomnia, Cultural Fest"
+    place: IISER Mohali
+    note: "Sponsorship outreach and financial coordination."
+  - start: 2026-09
+    title: "IISER Mohali 20th Foundation Day"
+    place: IISER Mohali
+    note: "Part of the organising team."
+  - start: 2026-08
+    title: "Incoming Batch Registration"
+    place: IISER Mohali
+    note: "Convener of the team managing registration for the new batch."
