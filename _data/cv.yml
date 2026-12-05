@@ -55,7 +55,7 @@ experience:
     bullets:                                                                                                         
       - Studied parametric four-wave mixing and supercontinuum generation in optical fibres, focusing on dispersion, energy conservation and phase-matching.
       - Learned fibre cleaving and splicing, and used an optical spectrum analyser to characterise supercontinuum spectra.
-      - Cut a Python four-wave mixing simulation's runtime from about 2 days to 1 hour through vectorisation, a better algorithm and a step-by-step physics derivation. It scans roughly 300 million frequency pairs and returns about 200,000 valid combinations.
+      - Cut the runtime of a Python FWM simulation from about 2 days to 1 hour through vectorisation, a better algorithm,and a physics-based approach. The code scans roughly 300 million frequency pairs and returnsabout 200,000 valid combinations.
 
   - start: 2025-05
     end: 2025-07
