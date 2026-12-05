@@ -1,11 +1,7 @@
 # Projects (software, repos, tools), shown on /projects/. Newest year first is applied automatically.
 # Only `year` and `title` are required. Copy templates/project.yml for the full shape.
 # Entries marked `sample: true` show a "Sample entry" note: edit the entry and delete that line, or delete the block.
-- year: 2026
-  title: "Four-wave mixing and supercontinuum generation in fibres"
-  summary: "Research internship at PhInLAB, IIT Bombay. I simulated parametric four-wave mixing pairs and cut the Python code's runtime from about 2 days to 1 hour."
-  links:
-    - { label: Blog, url: "https://nirbhik-cell.github.io/blog/2026/08/17/blog-IITB-internship/" }
+
 - year: 2026
   title: Quantum mechanics simulations
   summary: "One-particle quantum mechanics, spin and open systems in Python: square wells, the harmonic oscillator, tunnelling, time evolution and density matrices, with interactive demos in the browser. Ongoing."
@@ -13,13 +9,7 @@
   links:
     - { label: GitHub, url: https://github.com/nirbhik-cell/Q-Mech-Sim }
     - { label: Project page, url: "https://nirbhik-cell.github.io/Q-Mech-Sim/" }
-- year: 2026
-  title: PhotonicSim
-  summary: "Python library for free-space linear optics: rays, Gaussian beams, diffraction and polarization. Built over time alongside my PHY 211 and PHY 311 optics labs, with simulations of prism spectroscopy, the Fabry-Perot etalon, Michelson and Mach-Zehnder interferometers and Foucault's speed-of-light experiment."
-  link: https://nirbhik-cell.github.io/PhotonicSim/
-  links:
-    - { label: GitHub, url: https://github.com/nirbhik-cell/PhotonicSim }
-    - { label: Project page, url: "https://nirbhik-cell.github.io/PhotonicSim/" }
+
 - year: 2026
   title: TDSE simulator
   summary: "Time-dependent Schrödinger equation solved on a grid, reproducing tunneling, double-slit interference, quantized levels, coherent states, resonance and revivals, each checked against its analytic solution."
@@ -27,6 +17,21 @@
   links:
     - { label: GitHub, url: https://github.com/nirbhik-cell/TDSE-simulator }
     - { label: Project page, url: "https://nirbhik-cell.github.io/TDSE-simulator/" }
+
+- year: 2026
+  title: "Four-wave mixing and supercontinuum generation in fibres"
+  summary: "Research internship at PhInLAB, IIT Bombay. I simulated parametric four-wave mixing pairs and cut the Python code's runtime from about 2 days to 1 hour."
+  links:
+    - { label: Blog, url: "https://nirbhik-cell.github.io/blog/2026/08/17/blog-IITB-internship/" }
+
+- year: 2025
+  title: PhotonicSim
+  summary: "Python library for free-space linear optics: rays, Gaussian beams, diffraction and polarization. Built over time alongside my PHY 211 and PHY 311 optics labs, with simulations of prism spectroscopy, the Fabry-Perot etalon, Michelson and Mach-Zehnder interferometers and Foucault's speed-of-light experiment."
+  link: https://nirbhik-cell.github.io/PhotonicSim/
+  links:
+    - { label: GitHub, url: https://github.com/nirbhik-cell/PhotonicSim }
+    - { label: Project page, url: "https://nirbhik-cell.github.io/PhotonicSim/" }
+
 - year: 2025
   title: Maps, flows and chaos
   summary: "Numerical study of chaos in deterministic systems: maps (logistic, tent, Hénon, cat map) and flows (Lorenz, Rössler), with Lyapunov exponents, bifurcations, Feigenbaum constants, synchronisation and chaos control."

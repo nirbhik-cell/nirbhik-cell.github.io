@@ -8,8 +8,7 @@ initials: NG
 
 headline: 3rd-year BS-MS Physics student at IISER Mohali.   # DRAFT
 intro: >-
-  I'm a lab member at the Ultra Low Temperature Lab, IISER Mohali. I build numerical simulations of physical systems, from chaotic dynamics to quantum mechanics and photonics.
-
+  I'm a lab member at the Ultra Low Temperature Lab, IISER Mohali.
 # Optional portrait for the About block. Put the file in assets/images/ and write its path, e.g.
 # photo: assets/images/nirbhik.jpg   (4:5 portrait works best, at least 400x500). Leave empty to show the placeholder.
 photo: "assets/images/nirbhik.png"
@@ -31,7 +30,7 @@ education:
   - start: 2022
     end: 2024
     degree: Senior Secondary (Class 12)
-    institution: Modern Delhi International School, New Delhi
+    institution: Modern Delhi International School, Faridabad
     note: CBSE Board
     
 experience:
@@ -57,6 +56,7 @@ experience:
       - Studied parametric four-wave mixing and supercontinuum generation in optical fibres, focusing on dispersion, energy conservation and phase-matching.
       - Learned fibre cleaving and splicing, and used an optical spectrum analyser to characterise supercontinuum spectra.
       - Cut a Python four-wave mixing simulation's runtime from about 2 days to 1 hour through vectorisation, a better algorithm and a step-by-step physics derivation. It scans roughly 300 million frequency pairs and returns about 200,000 valid combinations.
+
   - start: 2025-05
     end: 2025-07
     role: Research Intern
