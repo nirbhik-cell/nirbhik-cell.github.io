@@ -15,7 +15,7 @@ A fibre fuse is a bright spot of damage that travels along the glass. It is the 
 
 That one bad run taught me more about high power fibre than a good day of data would have. It also made the whole subject feel physical in a way my simulations had not yet managed. Before that afternoon the fibre was a line in a code file. After it, the fibre was a thing that could break.
 
-This post is about how I ended up in that room, what I am trying to work out while I am there, and the people who made it the best part of my third year. It is long. I wanted to get the physics down properly, because writing it out forces me to find the parts I do not understand yet, and there are plenty of those.
+This post is about how I ended up in that room, what I am trying to work out while I am there, and the people who made it the best part of my third year. It is long, because writing the physics out properly forces me to find the parts I do not understand yet, and there are plenty of those.
 
 ## Arriving nervous
 
@@ -89,7 +89,7 @@ Somewhere in the middle of all this I realised that the code I had been writing 
 
 I wrote some rules for myself before I wrote any code. Dispersion and nonlinearity models live in separate files, so I can add a new method and choose which one a run uses. Every setting I might want to change sits in one main file, so nothing is buried in the middle of a function. The data analysis stays out of the simulator entirely. And I do not approximate in silence: I never truncate interactions or change the physics to make a run faster, and any optimization I do make is documented and validated before I trust it. The same code should run the same physics on a laptop and on an HPC cluster.
 
-For a while I planned to build the same thing in Python as well, so that the concepts would work in both languages. In October I dropped that and went MATLAB only. One solid implementation is worth more than two half finished ones, and I would rather finish one thing.
+I ended up using both MATLAB and Python.
 
 The core of the simulator is a solver for the generalized nonlinear Schrödinger equation, the GNLSE. In its general form it looks like this:
 
@@ -97,7 +97,7 @@ $$
 \frac{\partial A}{\partial z} = -\frac{\alpha}{2}A + \sum_{k\ge 2}\frac{i^{k+1}\beta_k}{k!}\frac{\partial^k A}{\partial T^k} + i\gamma\left(1+\frac{i}{\omega_0}\frac{\partial}{\partial T}\right)\left(A(z,T)\int_{-\infty}^{\infty}R(T')\,|A(z,T-T')|^2\,dT'\right).
 $$
 
-Reading it from left to right: $A$ is the envelope of the light as it moves down the fibre, $\alpha$ is the loss, the $\beta_k$ terms are dispersion, and the last term carries both the Kerr effect and Raman scattering through the response function $R$. It is one equation, but it hides most of the fibre's behaviour. Solving it well is where the interesting problems are.
+Reading it from left to right: $A$ is the envelope of the light as it moves down the fibre, $\alpha$ is the loss, the $\beta_k$ terms are dispersion, and the last term carries both the Kerr effect and Raman scattering through the response function $R$. It is one equation, but it hides most of the fibre's behaviour, and the interesting problems are in solving it well.
 
 I do not plan to trust a single solver. The GNLSE model is going to be checked against two or three independent models, so that no single method can fool me. If the edges show up in one model and not in another, that is information too.
 
@@ -105,7 +105,7 @@ I do not plan to trust a single solver. The GNLSE model is going to be checked a
 
 My working idea is that the energy transfer at the edges of the spectrum comes from non-degenerate four-wave mixing. The mechanism I imagine creeps in at small power, even when the phase mismatch is small, around 0.1, and a picture built only on Raman gain does not capture it.
 
-In early November I changed direction. I put the OSA data aside and decided to work strictly on the theory and the computation. The pair list now covers both degenerate and non-degenerate cases, and it feeds the simulator, which has to answer the question directly: if I build the model honestly, do the edge transfers appear on their own? If they do, the hypothesis has support. If they do not, that is also a result.
+Later in the internship I changed direction. I put the OSA data aside and decided to work strictly on the theory and the computation. The pair list now covers both degenerate and non-degenerate cases, and it feeds the simulator, which has to answer the question directly: if I build the model honestly, do the edge transfers appear on their own? If they do, the hypothesis has support. If they do not, that is also a result.
 
 It felt like a retreat when I did it. I had spent weeks on the data. In hindsight it was focusing, and I think the work is better for it.
 
@@ -121,7 +121,7 @@ What I picked up from him is harder to name than any one technique. He showed me
 
 Beena didi is helpful and fun in equal measure, which is exactly why she makes such an easy target for teasing. Saloni didi was warm like an elder sister, and honestly a bit like a therapist to me, because I ranted everything to her. Rudra bhaiya was funny and easygoing, the kind of person who makes a long day shorter. Ambiga didi was the quiet one, and once in a while she would drop some of her crazy lore. Arun sir kept the room lively with dry, sarcastic one liners. A lab with that sort of humour in it is a lab where people feel safe saying they made a mistake.
 
-I was there mostly to assist and learn, so I spent a lot of time watching the group do the real work on the spectrometer experiment: aligning, measuring, and fixing the many small things that kept going wrong. It showed me how experimental physics actually runs. It is a team sport, and the spectra that gave me my research question came out of effort that was not mine.
+I was there mostly to assist and learn, so I spent a lot of time watching the group do the real work on the spectrometer experiment: aligning, measuring, and fixing the many small things that kept going wrong. It showed me how experimental physics actually runs. The spectra that gave me my research question came out of the group's effort, not mine.
 
 ## Everything that was not work
 
@@ -129,7 +129,7 @@ We had lunch together, and we took chai breaks that ran longer than they should 
 
 One afternoon a few of us were playing Roblox in the lab when Arun sir walked in. He pretended not to notice. It was one of the funniest things that happened all internship.
 
-We went bowling. Somebody rolled a 206, and none of us can remember who, which did not stop us from using that score to tease Beena didi for the rest of the evening. I gutter balled five times in a row. Five. The teasing started immediately and has not stopped, and I am not asking it to. You can fail in spectacular fashion in front of people who like you, and everyone still has a good evening. The fibre fuse taught me the same thing in a more expensive way.
+We went bowling. Somebody rolled a 206, and none of us can remember who, which did not stop us from using that score to tease Beena didi for the rest of the evening. I gutter balled five times in a row. Five. The teasing started immediately and has not stopped, and I am not asking it to. You can fail in spectacular fashion in front of people who like you, and everyone still has a good evening.
 
 We also trekked at Naneghat to see the reverse waterfall, and it was one of the best treks I have done. The climb was the best part. At one point we almost gave up and kept going anyway. At another point the group split up, and I ended up in the forest about a kilometre in. I found my own way back to the track. I will remember that walk for a long time.
 
@@ -139,7 +139,7 @@ To Kavin bhaiya, Beena didi, Saloni didi, Rudra bhaiya, Ambiga didi and Arun sir
 
 The hybrid arrangement suits me better than I expected. On campus I get the things that only happen in person: a quick question to a mentor, an argument at a whiteboard, someone glancing at a spectrum and saying one sentence that changes how I read it. From my own desk I get long simulation runs and the quiet needed to rewrite code.
 
-A research day looks nothing like what people imagine. Most of it goes to checking a unit, or finding out why two curves that should agree do not, or realising an assumption I made last week was quietly wrong. The part that feels like physics is short. The part that feels like bookkeeping is long. I have come to think that both of them are the job.
+Most of a research day goes to checking a unit, or finding out why two curves that should agree do not, or realising an assumption I made last week was quietly wrong. The part that feels like physics is short. The part that feels like bookkeeping is long. I have come to think that both of them are the job.
 
 ## Where it stands
 

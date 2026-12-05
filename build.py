@@ -42,7 +42,7 @@ CV_PDF = "/assets/files/Nirbhik_Gupta_CV.pdf"
 SITE: dict[str, Any] = {
     "title": "Nirbhik Gupta",
     "initials": "NG",
-    "description": "Nirbhik Gupta: physics student at IISER Mohali, research intern in nonlinear photonics at IIT Bombay.",
+    "description": "Nirbhik Gupta: physics student at IISER Mohali and lab member at its Ultra Low Temperature Lab.",
     "url": os.environ.get("SITE_URL", "https://nirbhik-cell.github.io").rstrip("/"),
     "baseurl": os.environ.get("BASE_URL", "").rstrip("/"),
     "footer_line": "Light travels 299,792,458 m/s. This page tried its best.",

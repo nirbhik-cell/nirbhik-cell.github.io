@@ -2,10 +2,9 @@
 
 My personal website, live at <https://nirbhik-cell.github.io/>
 
-I'm a third year BS-MS physics student at IISER Mohali. Since May I've been a research intern in nonlinear photonics
-at IIT Bombay, where I simulate cascaded four wave mixing for a fiber laser experiment. The summer before that I read
-my way through chaos and nonlinear dynamics at IISER Mohali. I'm interested in nonlinear dynamics, nonlinear optics
-and laser physics, and this site is where my CV, projects and writing live.
+I'm a third year BS-MS physics student at IISER Mohali and a lab member at its Ultra Low Temperature Lab. In summer
+2026 I was a research intern at PhInLAB, IIT Bombay, working on four wave mixing in optical fibres. The summer before
+that I read my way through chaos and nonlinear dynamics at IISER Mohali. This site is where my CV, projects and writing live.
 
 
 ## What's on the site

@@ -2,10 +2,17 @@
 # Only `year` and `title` are required. Copy templates/project.yml for the full shape.
 # Entries marked `sample: true` show a "Sample entry" note: edit the entry and delete that line, or delete the block.
 - year: 2026
-  title: "Fiber-laser experiment and four-wave mixing simulations"
-  summary: "Contributed to an ongoing fiber-laser experiment in a nonlinear photonics lab. Simulated parametric four-wave mixing pairs, running the simulations on the Rudra supercomputer."
+  title: "Four-wave mixing and supercontinuum generation in fibres"
+  summary: "Research internship at PhInLAB, IIT Bombay. I simulated parametric four-wave mixing pairs and cut the Python code's runtime from about 2 days to 1 hour."
   links:
     - { label: Blog, url: "https://nirbhik-cell.github.io/blog/2026/08/17/blog-IITB-internship/" }
+- year: 2026
+  title: Quantum mechanics simulations
+  summary: "One-particle quantum mechanics, spin and open systems in Python: square wells, the harmonic oscillator, tunnelling, time evolution and density matrices, with interactive demos in the browser. Ongoing."
+  link: https://nirbhik-cell.github.io/Q-Mech-Sim/
+  links:
+    - { label: GitHub, url: https://github.com/nirbhik-cell/Q-Mech-Sim }
+    - { label: Project page, url: "https://nirbhik-cell.github.io/Q-Mech-Sim/" }
 - year: 2026
   title: PhotonicSim
   summary: "Python library for free-space linear optics: rays, Gaussian beams, diffraction and polarization. Built over time alongside my PHY 211 and PHY 311 optics labs, with simulations of prism spectroscopy, the Fabry-Perot etalon, Michelson and Mach-Zehnder interferometers and Foucault's speed-of-light experiment."
@@ -23,8 +30,9 @@
 - year: 2025
   title: Maps, flows and chaos
   summary: "Numerical study of chaos in deterministic systems: maps (logistic, tent, Hénon, cat map) and flows (Lorenz, Rössler), with Lyapunov exponents, bifurcations, Feigenbaum constants, synchronisation and chaos control."
-  link: https://github.com/nirbhik-cell/Chaos
+  link: https://nirbhik-cell.github.io/Chaos/
   links:
     - { label: GitHub, url: https://github.com/nirbhik-cell/Chaos }
+    - { label: Project page, url: "https://nirbhik-cell.github.io/Chaos/" }
     - { label: Blog, url: "https://nirbhik-cell.github.io/blog/2025/07/21/blog-chaos-internship/" }
   

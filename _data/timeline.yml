@@ -11,4 +11,11 @@ learning:
     end: 2025-07
     title: Nonlinear Dynamics and Chaos (Strogatz)
     note: Self-study alongside the research internship at IISER Mohali.
+  - start: 2025
+    title: "QFTA 2025: Quantum Foundations and Technological Applications"
+    place: IISER Mohali
+    note: "Workshops on quantum measurement, entanglement, metrology and sensing, and QKD."
+  - start: 2026-08
+    title: IQM Quantum Summer School 2026
+    note: "25 to 27 August. Practical sessions on quantum algorithms and superconducting hardware: built and ran circuits (Bernstein-Vazirani, Grover's search, QAOA) on IQM Resonance, and studied pulse-level control and noise."
 life: []

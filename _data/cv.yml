@@ -7,9 +7,8 @@ name: Nirbhik Gupta
 initials: NG
 
 headline: 3rd-year BS-MS Physics student at IISER Mohali.   # DRAFT
-# DRAFT: I will edit the interests line.
 intro: >-
-  Currently a research intern at IISER Mohali.
+  I'm a lab member at the Ultra Low Temperature Lab, IISER Mohali. I build numerical simulations of physical systems, from chaotic dynamics to quantum mechanics and photonics.
 
 # Optional portrait for the About block. Put the file in assets/images/ and write its path, e.g.
 # photo: assets/images/nirbhik.jpg   (4:5 portrait works best, at least 400x500). Leave empty to show the placeholder.
@@ -43,7 +42,8 @@ experience:
     institution: IISER Mohali
     advisor: Prof. Ananth Venkatesan
     bullets:
-      - Made a Spin Coater for thin film deposition and lithography experiments.
+      - Made a spin coater from scratch for thin film deposition and lithography experiments, with a brushless motor driven through an ESC and an ESP32 controller that sets and regulates the spin speed.
+      - Handled the electronics, wiring and control software for the setup.
 
   - start: 2026-05
     end: 2026-07
@@ -54,8 +54,9 @@ experience:
     link: https://sites.google.com/view/phinlab/home
     lab_description: "Nonlinear photonics and laser systems development: fiber laser sources used in spectroscopy and sensing." 
     bullets:                                                                                                         
-      - Contributed to an ongoing fiber-laser experiment in a nonlinear photonics lab.
-      - Simulated parametric four-wave mixing pairs, running the simulations on the Rudra supercomputer.
+      - Studied parametric four-wave mixing and supercontinuum generation in optical fibres, focusing on dispersion, energy conservation and phase-matching.
+      - Learned fibre cleaving and splicing, and used an optical spectrum analyser to characterise supercontinuum spectra.
+      - Cut a Python four-wave mixing simulation's runtime from about 2 days to 1 hour through vectorisation, a better algorithm and a step-by-step physics derivation. It scans roughly 300 million frequency pairs and returns about 200,000 valid combinations.
   - start: 2025-05
     end: 2025-07
     role: Research Intern
@@ -63,6 +64,7 @@ experience:
     advisor: Prof. Sudeshna Sinha
     bullets:                                                                                                         
       - Studied nonlinear dynamics and chaos theory, following Strogatz's Nonlinear Dynamics and Chaos.
+      - Wrote Python simulations of the Lorenz and Rössler attractors, and looked at how finite-precision arithmetic affects chaotic maps.
 
 skills:
   programming: [Python, C/C++, MATLAB]

@@ -1,11 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
 <div class="page page--home">
-  <figure class="ng" data-ng>
-    {% include "ng.svg" %}
-    <canvas class="ng__canvas" aria-hidden="true" role="presentation"></canvas>
-  </figure>
-
   <section class="intro intro--narrow" aria-labelledby="hero-title">
     <h1 id="hero-title">{{ cv.name }}</h1>
     <p class="intro__headline">{{ cv.headline }}</p>
@@ -47,6 +42,5 @@
 </div>
 {% endblock %}
 {% block scripts %}
-<script type="module" src="{{ '/assets/js/ng-hero.js' | url }}?v={{ site.build_time }}"></script>
 <script type="module" src="{{ '/assets/js/timeline.js' | url }}?v={{ site.build_time }}"></script>
 {% endblock %}

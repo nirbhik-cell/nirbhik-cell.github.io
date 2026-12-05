@@ -47,7 +47,7 @@ Every run did the same thing. The orbit looked chaotic for about 50 steps, then 
 ![Tent map at slope 2 collapses to 0](/assets/images/03_tent_collapse_mu2.png)
 *Tent map at slope 2, \(x_0=0.5118216247002567\). Chaotic, then exactly \(0\) at step 52.*
 
-The guess was close, and the real reason is clean. A 64-bit float stores **53 significant bits**. For a start of the form \(x_0=k/2^{53}\) (which is what `random.random()` produces), write \(k=2^t m\) with \(m\) odd. Multiplying by \(2\) and subtracting \(1\) are both exact in binary, so the float orbit *is* the exact orbit:
+The guess was close. A 64-bit float stores **53 significant bits**. For a start of the form \(x_0=k/2^{53}\) (which is what `random.random()` produces), write \(k=2^t m\) with \(m\) odd. Multiplying by \(2\) and subtracting \(1\) are both exact in binary, so the float orbit *is* the exact orbit:
 
 \[
   x_n=\frac{2^n k \bmod 2^{53}}{2^{53}}.
@@ -88,7 +88,7 @@ Stability analysis told the story step by step. A fixed point \(x^*\) is stable 
 
 After that the algebra is impossible by hand but the pattern continues: periods 4, 8, 16, piling up near \(r_\infty\approx3.5699\), and beyond that, chaos threaded with windows of order. The widest is the period-3 window at \(r=1+\sqrt8\), born from nothing in a tangent (saddle-node) bifurcation and surrounded by **intermittency**: long, almost periodic stretches broken by chaotic bursts.
 
-My first time series, at \(r=3.5\), \(x_0=0.456\), showed a transient and then a clean cycle. My original notes described it as period 3. The numbers say period 4, with values \(0.3828,\ 0.5009,\ 0.8269,\ 0.8750\). I corrected the notes, and that is exactly why a bifurcation diagram throws the transient away.
+My first time series, at \(r=3.5\), \(x_0=0.456\), showed a transient and then a clean cycle. My original notes described it as period 3. The numbers say period 4, with values \(0.3828,\ 0.5009,\ 0.8269,\ 0.8750\). I corrected the notes.
 
 ![Time series at r = 3.5](/assets/images/07_logistic_r3p5.png)
 
@@ -113,7 +113,7 @@ The second half of the summer moved from maps to flows, \(\dot x=f(x)\). A one-d
 
 so the point is stable if \(f'(x^*)<0\) and unstable if \(f'(x^*)>0\).
 
-The **overdamped** picture made it click. Write \(f(x)=-V'(x)\) and the particle simply rolls downhill in a potential: minima are stable, maxima unstable. For \(\dot x=x-x^{3}\) the potential is \(V=-\tfrac12x^{2}+\tfrac14x^{4}\), a double well with stable states at \(x=\pm1\).
+The **overdamped** picture is the one that made sense to me. Write \(f(x)=-V'(x)\) and the particle simply rolls downhill in a potential: minima are stable, maxima unstable. For \(\dot x=x-x^{3}\) the potential is \(V=-\tfrac12x^{2}+\tfrac14x^{4}\), a double well with stable states at \(x=\pm1\).
 
 Then came the zoo of bifurcations, each with its normal form:
 
@@ -179,7 +179,7 @@ The internship ended with scripts and handwritten notes. I rebuilt it as a repos
 - **Measuring chaos from data.** Delay embedding, false nearest neighbours, correlation dimension, the 0-1 test, and the predictability horizon.
 - **Chaos as a random number source.** The logistic map at \(r=4\) passes the simple statistical tests on \(10^6\) bits, and the tent map fails them. But its whole future is set by one 53-bit number, so this is a demonstration, not a random number generator.
 
-Some things I could not settle, and the report says so rather than hiding it: why the slope-\(1.99\) tent map never collapses, and why my Rössler Lyapunov exponent sits \(7.6\%\) above the literature value.
+Two things I could not settle: why the slope-\(1.99\) tent map never collapses, and why my Rössler Lyapunov exponent sits \(7.6\%\) above the literature value.
 
 ## What I took away
 
@@ -187,7 +187,7 @@ Some things I could not settle, and the report says so rather than hiding it: wh
 2. **Simulations are only as good as their arithmetic.** The most memorable result of the summer was a map that "died" because of the 53-bit significand.
 3. **Analysis and numerics need each other.** Pencil-and-paper stability analysis told me *where* to look; the plots showed me what was there. And a plot caught my notes being wrong more than once (period 3 versus 4, and a fourth decimal place).
 4. **Plot everything.** Almost every idea I understood properly, I understood because I plotted it first.
-5. **Say what you did not do.** Every number in the report comes with the script that made it, literature values are labelled as comparisons, and there is a section of things not yet done.
+5. **Write down what you did not do.** Every number in the report comes with the script that made it, literature values are labelled as comparisons, and there is a section of things not yet done.
 
 ## Everything is open
 
